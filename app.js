@@ -5,7 +5,7 @@
   var D = window.FLOW_SITE_DATA;
   if (!S || !D) return;
 
-  var SPEC_BASE = 'https://github.com/kmbrady1a-prog/workFlow-Skills/blob/main/';
+  var SPEC_BASE = 'https://github.com/jigcrafted/workflow-skills/blob/main/';
   var PROMPT_PREVIEW_LIMIT = 4;
   var PROMPT_GROUPS = [
     { id: 'all', label: 'All Prompts' },

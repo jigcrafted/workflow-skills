@@ -68,8 +68,8 @@
     },
     {
       title: '2. Contributor clone: Push the 9 /flow-* plugins (Windows)',
-      meta: 'Staging-atomic sync to ~/.gemini/config/plugins/ with 4-rule disclosure',
-      code: 'git clone https://github.com/kmbrady1a-prog/workFlow-Skills.git\ncd workFlow-Skills\npowershell -ExecutionPolicy Bypass -File .\\scripts\\sync-plugins.ps1 -Direction PushToGlobal'
+      meta: 'Staging-atomic sync to ~/.gemini/config/plugins/ from the private authoring repo',
+      code: 'git clone https://github.com/jigcrafted/workflow-skills-source.git\ncd workflow-skills-source\npowershell -ExecutionPolicy Bypass -File .\\scripts\\sync-plugins.ps1 -Direction PushToGlobal'
     },
     {
       title: '3. Contributor clone: Verify manifests, rule caps & parity',
